@@ -1,6 +1,7 @@
 Late last year Microsoft released new portable .NET Core 1 and ASP.NET Core 1 frameworks. The idea this time around was to make it really portable after all these years. Unlike Microsoft of the earlier years, this time they made it all open source, and put it on the GitHub. The .NET Core is a subset of .NET Full and is available as a separate installation suitable for variety of operating systems.
 
 Note: These were known as .NET 5 and ASP.NET 5. Later Microsoft announced to rename them as Core 1 instead.
+
 I have been working on Microsoft technologies for a long time now and I thought this is a good move, as open source is driving more and more innovations. At the same time software world is increasingly talking about PaaS Clouds, Micro-Services, DevOps, and so on.
 
 Hence, I thought of experimenting with it all together with following objectives in mind.
