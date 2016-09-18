@@ -6,6 +6,7 @@ I have been working on Microsoft technologies for a long time now and I thought 
 Hence, I thought of experimenting with it all together with following objectives in mind.
 
 Objectives:
+
 1.	Try to use free, open-source, and cross-platform stuff as much as possible.
 2.	Create a website in ASP.NET Core targeting .Net Core.
 3.	Run it first on Linux, and then on Docker if possible.
